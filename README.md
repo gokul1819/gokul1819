@@ -1,5 +1,9 @@
 <h1 align="center">Hi 👋, I'm Gokul</h1>
 <h3 align="center">🎓 Undergraduate | 💻 Aspiring Software Developer | 🎮 Gamer</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=F75C7E&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;C%2B%2B+%7C+DSA+%7C+SQL;Preparing+for+Placements;Learning+Every+Day+🔥" />
+</p>
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=your-username&label=Profile%20Views&color=blueviolet&style=flat" />
@@ -74,6 +78,12 @@
 </p>
 
 ---
+## 💻 Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokul1819&layout=compact&theme=radical" />
+</p>
+
 
 ## 📫 Connect With Me
 <p>
