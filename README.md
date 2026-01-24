@@ -6,7 +6,7 @@
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=your-username&label=Profile%20Views&color=blueviolet&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=gokul1819&label=Profile%20Views&color=blueviolet&style=flat" />
 </p>
 
 ---
