@@ -21,11 +21,12 @@
 
 ## 🛠️ Tech Stack
 
+
 ### 👨‍💻 Languages
 <p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-B07219?style=for-the-badge&logo=java&logoColor=white"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="32" style="filter: drop-shadow(0 0 6px #1f6feb);" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="32" style="filter: drop-shadow(0 0 6px #f89820);" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="32" style="filter: drop-shadow(0 0 6px #ffd43b);" />
 </p>
 
 ### 🧠 Concepts
@@ -35,11 +36,25 @@
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
+<h3 align="left">📊 Skill Levels</h3>
+
+| Skill | Level |
+|------|-------|
+| <img src="https://skillicons.dev/icons?i=cpp" width="28"/> **C++** | ![](https://img.shields.io/badge/Advanced-1f6feb?style=for-the-badge) |
+| <img src="https://skillicons.dev/icons?i=java" width="28"/> **Java** | ![](https://img.shields.io/badge/Intermediate-f89820?style=for-the-badge) |
+| <img src="https://skillicons.dev/icons?i=python" width="28"/> **Python** | ![](https://img.shields.io/badge/Learning-ffd43b?style=for-the-badge) |
+| **DSA** | ![](https://img.shields.io/badge/Strong-ff6f00?style=for-the-badge) |
+| **SQL** | ![](https://img.shields.io/badge/Good-4479a1?style=for-the-badge) |
+
 ### 🧰 Tools
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code"/>
+  <!-- Git (White) -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+       width="32"
+       style="filter: invert(100%);" />&nbsp;&nbsp;&nbsp;
+  <!-- VS Code -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+       width="32" />
 </p>
 
 ---
