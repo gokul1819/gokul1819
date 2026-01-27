@@ -96,18 +96,24 @@
 ## 💻 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokul1819&layout=compact&theme=radical" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokul1819&layout=compact&theme=radical&hide=html,css,jupyter%20notebook" />
 </p>
+
 
 
 ## 📫 Connect With Me
 <p>
-  <a href="https://github.com/your-username">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github"/>
+  <a href="https://github.com/gokul1819" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+         width="32"
+         style="filter: invert(100%);" />
   </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/gokul-g-056a48327" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"
+         width="32" />
   </a>
 </p>
+
 
 ⭐ *Consistency > Talent | Learning every day*
